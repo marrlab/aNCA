@@ -1,7 +1,10 @@
 # Attention Pooling Enhances NCA-based Classification of Microscopy Images (aNCA)
 
-## Overview
-This project is designed for training and evaluating aNCA model using specified microscopy datasets and folds. It leverages Conda for environment management.
+This repository provides code for training and evaluating the **aNCA** model introduced in  
+[**Attention Pooling Enhances NCA-based Classification of Microscopy Images**](https://arxiv.org/abs/2508.12324).
+
+aNCA extends Neural Cellular Automata (NCA) with an attention pooling mechanism, achieving competitive results on multiple microscopy datasets while maintaining a lightweight architecture.
+
 
 ## Setup
 ### 1. Create Conda Environment
@@ -32,10 +35,6 @@ To get a summary of the evaluation archive "res.pkl", run:
 ```sh
 python3 res.py 
 ```
-
-## Additional Information
-- Class-wise distribution of 6 datasets provided.
-- Trained checkpoints for fold 1 of each dataset are provided in the folder results/.
 
 ## Contact
 For any questions or issues, feel free to open an issue or reach out!
